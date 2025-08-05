@@ -1,0 +1,19 @@
+midjourney_token_r: YOUR_R_TOKEN_HERE
+midjourney_token_i: YOUR_I_TOKEN_HERE
+api_base: www.midjourney.com
+ws_base: ws.midjourney.com
+suffix: --v 7
+save_folder: generated_images
+save_path_prefix: /mj
+sub_path_rule: '{job_id}'
+impersonate_browser: safari
+rate_limit_rpm: 60
+rate_limit_rpd: 1000
+http_timeout: 30
+websocket_timeout: 300
+image_download_timeout: 60
+total_generation_timeout: 600
+image_download_retries: 3
+image_download_retry_delay: 2
+test_mode: false
+test_response_delay: 3
